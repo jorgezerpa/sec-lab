@@ -29,6 +29,7 @@ app.use('/api/v1', payment);
 
 // deployment
 __dirname = path.resolve();
+console.log(__dirname);
 initAppBootstrap();
 if (process.env.NODE_ENV === 'production') {
     app.use(express.static(path.join(__dirname, '../client/build')));
